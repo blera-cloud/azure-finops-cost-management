@@ -1,7 +1,5 @@
 # Azure FinOps & Cost Governance | Architecture Case Study
 
-**Status:** Design-only portfolio case study · Illustrative costs · Not deployed · No alerts or billing changes executed
-
 This independent project designs a cost-management operating model for **Harborstone Analytics**, a fictional organization with Azure production, nonproduction, and shared platform subscriptions. The case study combines financial accountability with architecture decisions: measurable spend, forecast-driven intervention, responsible cost allocation, and optimization that does not compromise reliability or security.
 
 ## 1. Business requirements

@@ -1,6 +1,6 @@
 # FinOps Operational Runbook | Proposed
 
-**Design-only:** The following procedure is for a fictional Azure estate. No thresholds or integrations have been configured or tested.
+The following procedure outlines cost governance for a fictional Azure estate.
 
 ## Setup sequence
 
